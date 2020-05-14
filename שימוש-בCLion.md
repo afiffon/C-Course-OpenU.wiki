@@ -43,7 +43,7 @@ CLion יזהה אוטומטית את ההפצה שהתקנתם האפליקצי�
 
 
 בסיום הוספת הToolchains העלו למעלה או הורידו למטה בסדר את הToolchain שבה אתם רוצים להשתמש.
-
+[(מקור ועוד מידע)](https://www.jetbrains.com/help/clion/how-to-use-wsl-development-environment-in-clion.html)
 ### הגדרה ראשונית על Linux
 לאחר שהתקנתם את CLion, הוא יבקש מכם להגדיר toolchain.
 אם תרצו להשתמש הקומפיילר הפופולרי  `gcc` עליכם למלא את השדות הבאים:
